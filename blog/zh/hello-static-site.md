@@ -1,6 +1,6 @@
 ---
 title: "第一条Post"
-date: 2026-12-05
+date: 2026-12-05 21:30:00
 tags: [技术]
 author: "Ryan"
 summary: "年终总结, 机器学习, 个人项目"

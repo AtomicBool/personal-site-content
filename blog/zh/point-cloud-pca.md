@@ -3,7 +3,7 @@ title: "点云的实现细节"
 date: 2026-12-05 21:32:06
 tags: [技术]
 author: "Ryan"
-summary: "技术杂谈"
+summary: "blog的点云是怎么用PCA实现的"
 ---
 
 ## 底层数学

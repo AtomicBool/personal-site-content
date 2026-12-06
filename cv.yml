@@ -1,0 +1,55 @@
+# ===========================================================================
+# CV 内容。中文/英文用 {zh: ..., en: ...}；单一字符串则两种语言共用。
+# 网页版是简化排版，PDF 版是完整排版，共用这份数据。
+# ===========================================================================
+
+name: "Enrui (Ryan) Zhang"
+
+headline:
+  zh: "个人简历"
+  en: "CV"
+
+contact:
+  email: "atmcbool@student.ubc.ca"
+  # phone: "+86 000 0000 0000"
+  location:
+    zh: "Vancouver"
+    en: "Vancouver"
+  website: "https://atomicbool.github.io"
+  github: "github.com/atomicbool"
+
+summary:
+  zh: >-
+    本科生
+  en: >-
+    Undergrad
+
+experience:
+
+education:
+  - degree:
+      zh: "理学学士 (专业未定)"
+      en: "B.Sc. (Major Undecided)"
+    institution: "University of British Columbia"
+    location:
+      zh: "温哥华, 加拿大"
+      en: "Vancouver, Canada"
+    start: 2026-09
+    end: 2028-08
+    details:
+      zh: "如果要拔智齿就得晚毕业了"
+      en: ""
+
+skills:
+  - category:
+      zh: "语言"
+      en: "Languages"
+    items: ["Claude Code", "Codex", "English(B2-C1)"]
+  - category:
+      zh: "数学"
+      en: "Math"
+    items: ["Basic Linear Algebra", "Basic Single Variable Claculus"]
+  - category:
+      zh: "研究兴趣"
+      en: "Research Interest"
+    items: ["Better Memory Retrieval", "Better Computer Use", "Looped Trasnformer (application in Robotics)"]
